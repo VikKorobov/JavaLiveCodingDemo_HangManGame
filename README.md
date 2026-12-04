@@ -10,6 +10,10 @@ Players attempt to discover the hidden word by guessing individual letters or en
 
 The game continues until the player successfully guesses the word or runs out of lives.
 
+## Disclaimer
+
+This project was developed during a short, time-constrained live coding session. As such, the code may contain inconsistencies, shortcuts and opportunities for refactoring. The primary focus was on demonstrating programming concepts in an accessible and interactive manner rather than producing a polished, optimized or production-ready implementation.
+
 ## Educational Purpose
 
 The primary goal of this project was to demonstrate how fundamental programming concepts can be combined to implement a complete interactive application using an imperative programming style.
