@@ -17,6 +17,8 @@ class App{
         var chosenWord = words.get(random.nextInt(10, words.size())).trim().toUpperCase();
         
         var lives = 9;
+
+        //NOTE: Fancy stuff called REGEX. I Looked it up. It counts the number of unique letters in the chosen word.
         var letters = chosenWord.replaceAll("(?i)(.)(?=.*?\\1)", "").length();
         
         var currentWordGuess = new ArrayList<String>();
