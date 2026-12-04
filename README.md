@@ -1,6 +1,6 @@
 # Java Hangman
 
-A Java-based implementation of the classic Hangman game, developed during a live coding demonstration to introduce an entry-level programming audience to imperative programming.
+A Java-based implementation of the classic Hangman game, developed during a live coding demonstration for an entry-level programming audience. The project showcases two programming styles, imperative and procedural, through separate implementations of the same application, demonstrating how explicit control flow and direct state manipulation can evolve into a more structured, modular and maintainable solution.
 
 ## Overview
 
